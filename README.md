@@ -1,4 +1,4 @@
-📸 Photo Resizer Pro
+📸 image-resize
 
 A modern Python desktop GUI app that allows you to easily resize, convert, and batch-process images — all in a clean dark-mode interface.
 
@@ -25,8 +25,8 @@ Tkinter – for file dialogs and UI integration
 
 Clone this repository:
 
-git clone https://github.com/<your-username>/photo-resizer-pro.git
-cd photo-resizer-pro
+git clone https://github.com/waduzzaman/image-resize
+cd image-resize
 
 
 Install dependencies:
